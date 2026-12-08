@@ -32,3 +32,7 @@ data/
 .coverage
 frontend/node_modules/
 frontend/dist/
+
+.venv-m2/
+node_modules/
+M1_dataset/
